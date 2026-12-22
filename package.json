@@ -1,0 +1,10 @@
+{
+  "name": "shopkart-dress-store",
+  "version": "1.0.0",
+  "description": "Online dress selling storefront with Node.js backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
